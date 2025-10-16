@@ -129,6 +129,6 @@ h1 {
     margin-left: 20px;
     margin: 20px auto; /* centraliza horizontalmente e adiciona espaço vertical */
     max-width: 420px; /* largura máxima da caixa (ajuste se quiser maior/menor) */
-    box-shadow: 0 0 6px rgba(0, 0, 0, 0.05); /* leve sombra como no modelo */
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.05); /* sombra */
 }
 
